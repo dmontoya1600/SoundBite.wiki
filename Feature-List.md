@@ -10,7 +10,12 @@
 * Will display users created libraries
 * Non-auth users will not have access to this page
 
+# Comments
+* Auth-users can create comments for individual soundBites and read other user's comments
+* Non-auth users can only read the comments.
+
 # SoundBites
+* Will have their own page with comments displayed
 * All users can listen to soundBites
 * Can be listened to as the user navigates the rest of the site.
 
@@ -20,3 +25,8 @@
 # Library 
 * Libraries are collection of soundBites to help with organization
 * Creators can create their own libraries to display their created soundBites.
+
+# Bonus 
+* Liking and disliking individual soundBites and have a rating system based on likes and dislikes
+
+
