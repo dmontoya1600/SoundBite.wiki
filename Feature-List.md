@@ -1,0 +1,16 @@
+# Account Creation
+* User can sign up, log in, and log out
+* Users can use a demo log in to try the logged-in user features.
+* Users can't use certain features without logging in
+-- Uploading soundBites
+-- Subscribe to creators
+
+# Users Page
+* Will display users subscribed creators
+* Will display users created soundBites
+* Non-auth users will not have access to this page
+
+# SoundBites
+* All users can listen to soundBites
+* Can be listened to as the user navigates the rest of the site.
+
