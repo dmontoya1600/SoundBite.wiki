@@ -15,6 +15,7 @@
 * Non-auth users can only read the comments.
 
 # SoundBites
+* Users can CRUD SoundBites
 * Will have their own page with comments displayed
 * All users can listen to soundBites
 * Can be listened to as the user navigates the rest of the site.
