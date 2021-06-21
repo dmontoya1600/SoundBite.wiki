@@ -40,3 +40,13 @@
 | title       | varchar   | Not Null     |
 | imageUrl    | varchar   | Not Null     |
 * userId references Users Table
+
+
+## Subscription
+| column name   | data type | details      |
+|---------------|-----------|--------------|
+| id            | integer   | PK, Not Null |
+| userId        | integer   | FK, Not null |
+| creatorUserId | integer   | FK, Not null |
+* userId references Users Table
+* createUserId references Users Table
