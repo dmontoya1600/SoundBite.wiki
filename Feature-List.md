@@ -7,7 +7,7 @@
 
 # Users Page
 * Will display users subscribed creators
-* Will display users created soundBites
+* Will display users created libraries
 * Non-auth users will not have access to this page
 
 # SoundBites
@@ -16,3 +16,7 @@
 
 # Subscription 
 * Auth-users can subscribe to creator users.
+
+# Library 
+* Libraries are collection of soundBites to help with organization
+* Creators can create their own libraries to display their created soundBites.
