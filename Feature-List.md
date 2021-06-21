@@ -2,8 +2,8 @@
 * User can sign up, log in, and log out
 * Users can use a demo log in to try the logged-in user features.
 * Users can't use certain features without logging in
--- Uploading soundBites
--- Subscribe to creators
+  - Uploading soundBites
+  - Subscribing to creators
 
 # Users Page
 * Will display users subscribed creators
@@ -15,7 +15,7 @@
 * Can be listened to as the user navigates the rest of the site.
 
 # Subscription 
-* Auth-users can subscribe to creator users.
+* Auth-users can subscribe to creator users through the click of a button.
 
 # Library 
 * Libraries are collection of soundBites to help with organization
