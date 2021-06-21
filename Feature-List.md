@@ -14,3 +14,5 @@
 * All users can listen to soundBites
 * Can be listened to as the user navigates the rest of the site.
 
+# Subscription 
+* Auth-users can subscribe to creator users.
